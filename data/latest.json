@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-30T09:28:08.369095+00:00",
+  "generated_at": "2026-11-30T10:29:33.538994+00:00",
   "status": "Automatisch aus RSS-Feeds zusammengestellt. Inhalte nicht unabhängig faktengeprüft.",
   "articles": [
-    {
-      "section": "Region",
-      "source": "Tagesschau Baden-Württemberg",
-      "title": "Urteil erwartet: Großvater soll Enkel mehrere Hundert mal missbraucht haben",
-      "lead": "Die eigenen Enkel soll ein Mann mehrere Hundert mal missbraucht haben. In dem Prozess gegen den 84-Jährigen soll am Montag das Urteil fallen.",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-urteil-erwartet-grossvater-soll-enkel-mehrere-hundert-mal-missbraucht-haben-100.html",
-      "published": "2026-11-30T06:53:17+00:00",
-      "verification": "Quellenmeldung; nicht unabhängig geprüft"
-    },
     {
       "section": "Region",
       "source": "Tagesschau Baden-Württemberg",
       "title": "14-Jähriger stirbt bei Badeunfall in Albstadt",
       "lead": "Ein Junge wurde leblos in einem Zwischenbecken einer Wasserrutsche eines Freizeitbads gefunden. Rettungskräfte konnten ihn nicht wiederbeleben.",
       "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-14-jaehriger-stirbt-bei-badeunfall-in-albstadt-100.html",
-      "published": "2026-11-30T06:40:00+00:00",
+      "published": "2026-11-30T07:08:00+00:00",
+      "verification": "Quellenmeldung; nicht unabhängig geprüft"
+    },
+    {
+      "section": "Region",
+      "source": "Tagesschau Baden-Württemberg",
+      "title": "Urteil erwartet: Großvater soll Enkel mehrere Hundert Mal missbraucht haben",
+      "lead": "Die eigenen Enkel soll ein Mann über Jahre hinweg immer wieder missbraucht haben. In dem Prozess gegen den 84-Jährigen soll am Montag das Urteil fallen.",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-urteil-erwartet-grossvater-soll-enkel-mehrere-hundert-mal-missbraucht-haben-100.html",
+      "published": "2026-11-30T06:53:17+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
@@ -45,6 +45,15 @@
       "lead": "Kurz und informativ - das Wichtigste für den Morgen und den Tag. Aktuelle Nachrichten für Baden-Württemberg live in unserem SWR Aktuell Newsticker.",
       "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-bw-newsticker-am-morgen-eine-tote-und-drei-lebensgefaehrlich-verletzte-nach-frontalzusammenstoss-im-kreis-calw-14-jaehriger-stirbt-in-freizeitbad-kriminalpolizei-ermittelt-100.html",
       "published": "2026-11-30T05:29:00+00:00",
+      "verification": "Quellenmeldung; nicht unabhängig geprüft"
+    },
+    {
+      "section": "Deutschland",
+      "source": "Tagesschau Inland",
+      "title": "Sachsen-Anhalt: SPD, Linke und Grüne planen Protest gegen Siegmund-Wahl",
+      "lead": "Am 8. Dezember könnte in Sachsen-Anhalt der erste AfD-Ministerpräsident gewählt werden. Die Bundestagsfraktionen von SPD, Linke und Grünen wollen vor Ort protestieren. Linke-Kandidatin von Angern hofft weiter auf eine überparteiliche Lösung.",
+      "url": "https://www.tagesschau.de/inland/protest-gegen-siegmund-wahl-in-sachsen-anhalt-100.html",
+      "published": "2026-11-30T09:45:51+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
@@ -84,12 +93,21 @@
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
-      "section": "Deutschland",
-      "source": "Tagesschau Inland",
-      "title": "Wie der geplante Spritpreisdeckel aussehen soll",
-      "lead": "Zu Silvester endet der \"Tankrabatt\". Er soll ab dem 4. Januar durch einen Spritpreisdeckel ersetzt werden, also eine Preis-Obergrenze an den Zapfsäulen. Allerdings begrenzt und mit Ausnahmen. Was ist konkret geplant?",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html",
-      "published": "2026-11-29T12:27:10+00:00",
+      "section": "Welt",
+      "source": "Tagesschau Ausland",
+      "title": "Kanzler Merz zu Papstaudienz in Rom eingetroffen",
+      "lead": "Friedrich Merz ist in Rom zu einer Privataudienz bei Papst Leo XIV. eingetroffen. Er ist der erste Besuch eines katholischen Bundeskanzlers beim Kirchenoberhaupt seit fast 30 Jahren.",
+      "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html",
+      "published": "2026-11-30T09:55:34+00:00",
+      "verification": "Quellenmeldung; nicht unabhängig geprüft"
+    },
+    {
+      "section": "Welt",
+      "source": "Tagesschau Ausland",
+      "title": "Nordkoreas Machthaber Kim vor Besuch in China",
+      "lead": "Zum zweiten Mal in diesem Jahr trifft sich Nordkoreas Machthaber Kim mit Chinas Staatschefs Xi. Dieses Mal sogar zu einem offiziellen Staatsbesuch - eine besondere Wertschätzung. Und ein Zeichen für die zuletzt verbesserten Beziehungen.",
+      "url": "https://www.tagesschau.de/ausland/asien/kim-china-nordkorea-100.html",
+      "published": "2026-11-30T09:47:52+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
@@ -122,28 +140,10 @@
     {
       "section": "Welt",
       "source": "Tagesschau Ausland",
-      "title": "Kanzler Merz in Rom: Nach Papstaudienz folgt Treffen mit Meloni",
-      "lead": "Nach Helmut Kohl vor fast 30 Jahren wird heute mit Friedrich Merz wieder ein katholischer Bundeskanzler zu einer Privataudienz im Vatikan empfangen. Später trifft Merz dann Italiens Regierungschefin Meloni.",
-      "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html",
-      "published": "2026-11-30T07:51:29+00:00",
-      "verification": "Quellenmeldung; nicht unabhängig geprüft"
-    },
-    {
-      "section": "Welt",
-      "source": "Tagesschau Ausland",
       "title": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
       "lead": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
       "url": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
       "published": "2026-11-30T05:56:56+00:00",
-      "verification": "Quellenmeldung; nicht unabhängig geprüft"
-    },
-    {
-      "section": "Welt",
-      "source": "Tagesschau Ausland",
-      "title": "Spaniens Konservative scheuen rechten Rand nicht",
-      "lead": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
-      "url": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
-      "published": "2026-11-30T04:43:40+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     }
   ],
