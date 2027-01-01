@@ -1,50 +1,86 @@
 {
-  "generated_at": "2026-12-31T13:05:11.261641+00:00",
+  "generated_at": "2027-01-01T13:38:57.514643+00:00",
   "status": "Automatisch aus RSS-Feeds zusammengestellt. Inhalte nicht unabhängig faktengeprüft.",
   "articles": [
     {
       "section": "Region",
       "source": "Tagesschau Baden-Württemberg",
-      "title": "Ein Stück Tradition zum Jahreswechsel: Wie Freiburger Bäcker Neujahrsbrezeln backen",
-      "lead": "In Südbaden gehört die Neujahrsbrezel traditionell zum Jahreswechsel. Zwei Bäckereien in Freiburg zeigen, wie viel Aufwand dahintersteckt und was sich im Lauf der Zeit veränderte.",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-ein-stueck-tradition-zum-jahreswechsel-wie-freiburger-baecker-neujahrsbrezeln-backen-100.html",
-      "published": "2026-12-31T11:12:58+00:00",
+      "title": "Silvesternacht: Kleinkind in Ulm durch Böller verletzt, Brand bei Discounter in Weinheim",
+      "lead": "In Ulm wurde ein Kleinkind von einem Feuerwerkskörper im Gesicht verletzt. In Weinheim (Rhein-Neckar-Kreis) brannte ein Discounter. In Sindelfingen flog ein Böller in eine Wohnung.",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-mehrere-braende-rund-um-silvester-discounter-in-weinheim-in-flammen-100.html",
+      "published": "2027-01-01T13:12:00+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Region",
       "source": "Tagesschau Baden-Württemberg",
-      "title": "Mittelleitplanke beschädigt: A5 bei Bühl Richtung Achern nach Unfall wieder frei",
-      "lead": "Nach einem Unfall auf der A5 zwischen Bühl und Achern ist die Autobahn in Fahrtrichtung Basel wieder frei. Die Fahrbahnen Richtung Süden waren am Morgen mehrere Stunden gesperrt.",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-mittelleitplanke-beschaedigt-a5-bei-buehl-richtung-achern-nach-unfall-gesperrt-100.html",
-      "published": "2026-12-31T10:58:00+00:00",
+      "title": "Wie WhatsApp, Google und Co. unsere Daten sammeln",
+      "lead": "Mails, Podcasts, Karten - für alles gibt es Apps. Und die sammeln unsere Daten. Ein Medienwissenschafter hat Tipps, wie wir uns im Netz unsichtbarer machen können.",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-wie-whatsapp-google-und-co-unsere-daten-sammeln-100.html",
+      "published": "2027-01-01T12:36:18+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Region",
       "source": "Tagesschau Baden-Württemberg",
-      "title": "Notfallsack richtig packen: Was im Ernstfall nicht fehlen darf",
-      "lead": "Was muss mit, wenn man in einem Notfall das Zuhause schnell verlassen muss? Das Deutsche Rote Kreuz zeigt in einem kostenlosen Kurs, was im Ernstfall unbedingt dabei sein sollte.",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-notfallsack-richtig-packen-was-im-ernstfall-nicht-fehlen-darf-100.html",
-      "published": "2026-12-31T09:25:16+00:00",
+      "title": "Wetterdienst warnt vor Sturm zum Jahresbeginn in Baden-Württemberg",
+      "lead": "Das neue Jahr beginnt stürmisch, für Teile des Landes gelten Unwetterwarnungen. In höheren Lagen ist außerdem starker Schneefall und Glätte möglich.",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-sturm-und-schnee-so-wird-das-wetter-zum-jahresbeginn-in-baden-wuerttemberg-100.html",
+      "published": "2027-01-01T12:07:00+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Region",
       "source": "Tagesschau Baden-Württemberg",
-      "title": "Brände, Explosionen und Betrunkene: Die Silvesternacht aus Sicht der Mannheimer Feuerwehr",
-      "lead": "Während Neujahr für viele Menschen ausgelassenes Feiern heißt, bedeutet es für Einsatzkräfte an Silvester vor allem eins - Stress. Das berichten Rettungskräfte aus der Region.",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-braende-explosionen-und-trunkenbolde-die-silvesternacht-aus-sicht-der-manneimer-feuerwehr-100.html",
-      "published": "2026-12-31T06:42:28+00:00",
+      "title": "Besondere Ehre für diese Sternsinger: Erst singen an den Haustüren, dann beim Ministerpräsidenten",
+      "lead": "Ferientage opfern für den guten Zweck: Mehr als 50 Sternsinger bringen in Oberdischingen den Segen von Haus zu Haus - und erleben in diesem Jahr eine ganz besondere Ehre.",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-besondere-ehre-fuer-diese-sternsinger-erst-singen-an-den-haustueren-dann-beim-ministerpraesidenten-100.html",
+      "published": "2027-01-01T10:37:32+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Region",
       "source": "Tagesschau Baden-Württemberg",
-      "title": "Schwertransporte auf der A6: Warum tonnenschwere Lkw immer wieder zum Problem werden",
-      "lead": "Feststeckende Lkw, fehlende Genehmigungen: Es häufen sich die Schlagzeilen rund um Schwertransporte. Doch woran liegt es, wenn die tonnenschweren Fahrzeuge nicht weiterkommen?",
-      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-schwertransporte-auf-der-a6-warum-tonnenschwere-lkw-immer-wieder-zum-problem-werden-100.html",
-      "published": "2026-12-31T06:03:33+00:00",
+      "title": "400 Jahre Silvesterritt in Westhausen: Eine Tradition, die Menschen und Generationen verbindet",
+      "lead": "Seit 400 Jahren ziehen Reiter an Silvester durch Westhausen. Der Brauch entstand aus einer Viehseuche und steht heute für Glauben und Gemeinschaft.",
+      "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-400-jahre-silvesterritt-in-westhausen-eine-tradition-die-menschen-und-generationen-verbindet-100.html",
+      "published": "2027-01-01T10:08:00+00:00",
+      "verification": "Quellenmeldung; nicht unabhängig geprüft"
+    },
+    {
+      "section": "Deutschland",
+      "source": "Tagesschau Inland",
+      "title": "Was die AfD im Westen vom Osten lernen will",
+      "lead": "2026 war ein Jahr, in dem die AfD so erfolgreich war wie nie - vor allem im Osten. Sie stellt zum ersten Mal eine Landesregierung. Was lernt die Partei daraus für die Wahlen im neuen Jahr, die alle im Westen stattfinden? Von Gabor Halasz.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-superwahljahr-landtagswahlen-100.html",
+      "published": "2027-01-01T11:25:19+00:00",
+      "verification": "Quellenmeldung; nicht unabhängig geprüft"
+    },
+    {
+      "section": "Deutschland",
+      "source": "Tagesschau Inland",
+      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+      "lead": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "published": "2027-01-01T10:52:49+00:00",
+      "verification": "Quellenmeldung; nicht unabhängig geprüft"
+    },
+    {
+      "section": "Deutschland",
+      "source": "Tagesschau Inland",
+      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+      "lead": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
+      "published": "2026-12-31T17:07:55+00:00",
+      "verification": "Quellenmeldung; nicht unabhängig geprüft"
+    },
+    {
+      "section": "Deutschland",
+      "source": "Tagesschau Inland",
+      "title": "Diese positiven Trends brachte 2026",
+      "lead": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bisch.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
+      "published": "2026-12-31T15:29:34+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
@@ -57,93 +93,57 @@
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
-      "section": "Deutschland",
-      "source": "Tagesschau Inland",
-      "title": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
-      "lead": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html",
-      "published": "2026-12-31T07:46:08+00:00",
-      "verification": "Quellenmeldung; nicht unabhängig geprüft"
-    },
-    {
-      "section": "Deutschland",
-      "source": "Tagesschau Inland",
-      "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-      "lead": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html",
-      "published": "2026-12-30T23:00:35+00:00",
-      "verification": "Quellenmeldung; nicht unabhängig geprüft"
-    },
-    {
-      "section": "Deutschland",
-      "source": "Tagesschau Inland",
-      "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-      "lead": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
-      "published": "2026-12-30T21:38:30+00:00",
-      "verification": "Quellenmeldung; nicht unabhängig geprüft"
-    },
-    {
-      "section": "Deutschland",
-      "source": "Tagesschau Inland",
-      "title": "OVG-Urteil: Kontrollen an Grenze zu Luxemburg 2025 waren rechtmäßig",
-      "lead": "Ein Jura-Professor hatte gegen die Kontrollen 2025 an der Grenze zu Luxemburg geklagt. In erster Instanz bekam er recht, das Oberverwaltungsgericht entschied nun anders. Der Fall hat grundsätzliche Bedeutung. Von C. Kehlbach und M.-M. Nordhardt.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/grenzkontrollen-ovg-urteil-schengen-luxemburg-100.html",
-      "published": "2026-12-30T18:01:48+00:00",
+      "section": "Welt",
+      "source": "Tagesschau Ausland",
+      "title": "Wie der Druck der USA unter Trump Venezuela und Kuba verändert",
+      "lead": "Erst Venezuela, jetzt Kuba: Unter der Trump-Regierung versuchen die USA, in Lateinamerika ihren Einfluss massiv auszubauen. Politologe Tobias Lambert erklärt beide Fälle - und wie sich Venezuela seit dem Politikwechsel entwickelt hat.",
+      "url": "https://www.tagesschau.de/ausland/amerika/usa-venezuela-kuba-interview-100.html",
+      "published": "2027-01-01T13:35:37+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Welt",
       "source": "Tagesschau Ausland",
-      "title": "Mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "lead": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Die Behörden melden mindestens 65 Tote nach einem Lawinenabgang im Gurez-Tal.",
-      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-      "published": "2026-12-31T12:14:09+00:00",
+      "title": "Brüchige Waffenruhe - Kiew meldet sechs Tote bei russischen Angriffen",
+      "lead": "Eine Waffenruhe über Neujahr sollte eine kurze Verschnaufpause im russisch-ukrainischen Krieg ermöglichen. Dennoch gab es neue Angriffe - nach Angaben Kiews wurden sechs Zivilisten in der Ukraine getötet.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html",
+      "published": "2027-01-01T12:15:57+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Welt",
       "source": "Tagesschau Ausland",
-      "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
-      "lead": "Der bislang größte Austausch von Soldaten aus Gefangenschaft im Verlauf des Ukraine-Kriegs ist abgeschlossen. Insgesamt kamen mehr als 3.400 ukrainische und russische Soldaten frei. Parallel dazu trat eine weitere Waffenruhe in Kraft.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
-      "published": "2026-12-31T11:11:31+00:00",
+      "title": "Katholische Kirche: Papst Leo XIV. ruft an Neujahr zu Frieden auf",
+      "lead": "Frieden bleibt das Leitmotiv von Leo XIV.: Bei einer Messe im Petersdom appelliert der Papst, die Spaltung in einer konfliktreichen Welt zu überwinden. Mahnende Worte findet er erneut zum technologischen Fortschritt.",
+      "url": "https://www.tagesschau.de/ausland/europa/katholische-kirche-papst-neujahr-100.html",
+      "published": "2027-01-01T12:14:58+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Welt",
       "source": "Tagesschau Ausland",
-      "title": "Libanon: Trotz wachsender Spannungen endet UNIFIL-Mission",
-      "lead": "Fast 50 Jahre lang haben die Blauhelme die Umsetzung der Waffenruhe zwischen Israel und dem Libanon überwacht. Heute läuft das Mandat aus - trotz der wachsenden Spannungen zwischen den Ländern. Von Sabina Matthay.",
-      "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html",
-      "published": "2026-12-31T09:58:44+00:00",
+      "title": "Gazastreifen: Mindestens 14 Tote bei israelischen Angriffen",
+      "lead": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe, doch immer wieder gibt es Angriffe. Nun sind dabei nach palästinensischen Angaben erneut mindestens 14 Menschen gestorben. Israel sagt, die Luftschläge hätten Terroristen gegolten.",
+      "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html",
+      "published": "2027-01-01T11:00:49+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Welt",
       "source": "Tagesschau Ausland",
-      "title": "Trump setzt Importverbot für chinesische Autos in Kraft",
-      "lead": "Mit US-Präsident Trumps Unterschrift tritt jetzt das im Dezember beschlossene Importverbot für chinesische Autos in Kraft. China protestiert scharf und wirft den USA Protektionismus vor.",
-      "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html",
-      "published": "2026-12-31T09:39:06+00:00",
+      "title": "Trotz Verbots - Toter und Verletzte bei Böllerei in den Niederlande",
+      "lead": "In den Niederlanden galt erstmals ein umfassendes Verbot für den Verkauf und die Verwendung von Feuerwerkskörpern. Doch viele Menschen deckten sich trotzdem ein. Ein Mann starb.",
+      "url": "https://www.tagesschau.de/ausland/europa/niederlande-silvester-boellerverbot-toter-100.html",
+      "published": "2027-01-01T08:49:42+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     },
     {
       "section": "Welt",
       "source": "Tagesschau Ausland",
-      "title": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
-      "lead": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
-      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html",
-      "published": "2026-12-31T09:01:51+00:00",
-      "verification": "Quellenmeldung; nicht unabhängig geprüft"
-    },
-    {
-      "section": "Welt",
-      "source": "Tagesschau Ausland",
-      "title": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
-      "lead": "Im Oktober stehen in Argentinien Präsidentschaftswahlen an. Der selbsternannte \"Anarcho-Kapitalist\" Milei hat angekündigt, wieder zu kandidieren. Nach drei Amtsjahren ist sein Land zunehmend gespalten. Von Kai Laufen.",
-      "url": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html",
-      "published": "2026-12-31T07:32:48+00:00",
+      "title": "Verbot in Kraft: EU verbietet Importe von russischem Flüssiggas",
+      "lead": "Die EU hat zum Jahreswechsel die Einfuhr von russischem Flüssiggas verboten. Damit will die EU ihre Energieabhängigkeit weiter reduzieren und Moskau Einnahmen zur Finanzierung seines Angriffskriegs gegen die Ukraine entziehen.",
+      "url": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+      "published": "2027-01-01T08:26:28+00:00",
       "verification": "Quellenmeldung; nicht unabhängig geprüft"
     }
   ],
